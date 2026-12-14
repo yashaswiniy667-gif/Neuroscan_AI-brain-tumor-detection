@@ -1,0 +1,10 @@
+tensorflow==2.15.0
+numpy<2.0
+streamlit
+pillow<13
+matplotlib
+pandas
+pymongo
+bcrypt
+python-dotenv
+reportlab<5
